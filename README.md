@@ -1,4 +1,6 @@
-# RoyFlow
+# dictation-overlay (archived)
+
+> This was an early prototype of a macOS dictation app. Its successor is **[Dictate](https://github.com/roy-elia/dictate)**. This repository is archived and no longer maintained.
 
 A personal macOS dictation pill built with Electron. It has four native pillars.
 
